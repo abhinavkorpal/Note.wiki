@@ -1,0 +1,1 @@
+(eventid eq globalprotectportal-auth-succ) and (receive_time geq '2020/03/25 14:00:00') and (receive_time leq '2020/04/15 14:12:00') and (description contains 'User name: abhinav.korpal')
